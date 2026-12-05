@@ -206,7 +206,7 @@ Install them either with `pip`:
 
 ```bash
 $> pip install markdown --user        # mandatory
-$> pip install pygments --user        # optional, for code block images
+$> pip install pygments pillow --user # optional, for code block images
 ```
 
 or, preferably, using your distribution's packages, e.g.:
